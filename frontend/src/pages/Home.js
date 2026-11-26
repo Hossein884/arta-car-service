@@ -143,10 +143,22 @@ function Home() {
         </div>
       </section>
 
-      {/* ---------- هوش مصنوعی ---------- */}
+      {/* ---------- دعوت به اقدام + هوش مصنوعی ---------- */}
       <section className="section">
-        <div className="section-inner">
-          <div className="ai-box">
+        <div className="section-inner" style={{ display: 'grid', gap: 'clamp(32px, 5vw, 64px)' }}>
+          {/* کادر آبی روشن (دعوت به اقدام) */}
+          <div className="cta-banner">
+            <div>
+              <h2>همین حالا هزینه تعمیر خودرو را تخمین بزنید</h2>
+              <p>فقط چند فیلد را پر کنید؛ نتیجه در چند ثانیه آماده است.</p>
+            </div>
+            <Link to="/predict" className="btn btn-light">
+              شروع کنید <ArrowLeft size={18} />
+            </Link>
+          </div>
+
+          {/* کادر سورمه‌ای (هوش مصنوعی) */}
+          <div className="ai-box" style={{ gridTemplateColumns: '1fr' }}>
             <div className="ai-text">
               <span className="section-tag dark"><Brain size={14} /> هوش مصنوعی</span>
               <h2>تخمین هزینه چطور انجام می‌شود؟</h2>
@@ -156,27 +168,6 @@ function Home() {
                 <li><CheckCircle2 size={20} /> دقت مدل روی داده‌ی تست اندازه‌گیری و در سایت نمایش داده می‌شود.</li>
               </ul>
             </div>
-            <div className="formula-card" dir="ltr">
-              <small>model</small>
-              <code>log(cost) = b0 + b1·model + b2·problem + b3·mileage</code>
-              <small>output</small>
-              <code>cost = exp( prediction )</code>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------- دعوت به اقدام ---------- */}
-      <section className="section cta-section">
-        <div className="section-inner">
-          <div className="cta-banner">
-            <div>
-              <h2>همین حالا هزینه تعمیر خودرو را تخمین بزنید</h2>
-              <p>فقط چند فیلد را پر کنید؛ نتیجه در چند ثانیه آماده است.</p>
-            </div>
-            <Link to="/predict" className="btn btn-light">
-              شروع کنید <ArrowLeft size={18} />
-            </Link>
           </div>
         </div>
       </section>

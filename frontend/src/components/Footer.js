@@ -23,7 +23,7 @@ function Footer() {
       </div>
 
       <div className="footer-bottom">
-        <span>ارتا — پروژه درسی، حسین سبزعلیان (God) و امید نادری </span>
+        <span>ارتا —  حسین سبزعلیان  و امید نادری </span>
         <div className="tech-chips">
           <span>React</span>
           <span>FastAPI</span>
