@@ -84,7 +84,7 @@ function Home() {
               <div className="glass-bar"><i style={{ width: '88%' }} /></div>
               <small className="glass-note">اطمینان مدل برای این نمونه: ۸۸٪</small>
             </div>
-            <span className="floating-chip chip-top"><Brain size={16} /> Multiple Linear Regression</span>
+            <span className="floating-chip chip-top"><Brain size={16} /> رگرسیون خطی چندگانه</span>
             <span className="floating-chip chip-bottom"><Gauge size={16} /> خطای میانگین حدود ۹٪</span>
           </div>
         </div>
